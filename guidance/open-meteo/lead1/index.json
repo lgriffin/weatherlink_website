@@ -300,5 +300,14 @@
    "ukmo_seamless"
   ],
   "complete": false
+ },
+ "2026-12": {
+  "models": [
+   "ecmwf_ifs025",
+   "icon_seamless",
+   "knmi_harmonie_arome_europe",
+   "ukmo_seamless"
+  ],
+  "complete": false
  }
 }
