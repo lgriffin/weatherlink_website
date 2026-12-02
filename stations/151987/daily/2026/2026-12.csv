@@ -1,0 +1,16 @@
+date,measurement,unit,min,max,avg,count
+2026-12-01,humidity.outdoor,percent,92.1,97.3,96.26,288
+2026-12-01,pressure.absolute,hPa,990.214,1000.069,992.92,288
+2026-12-01,pressure.seaLevel,hPa,1004.437,1014.393,1007.16,288
+2026-12-01,rain.daily,mm,,4.4,,288
+2026-12-01,rain.rate,mm/h,0,4.2,0.15,288
+2026-12-01,temperature.dewPoint,celsius,6.556,12.722,11.13,288
+2026-12-01,temperature.heatIndex,celsius,7.778,13.5,12.04,288
+2026-12-01,temperature.outdoor,celsius,7.778,13.167,11.69,288
+2026-12-01,temperature.thwIndex,celsius,5.333,13.5,11.56,288
+2026-12-01,temperature.wetBulb,celsius,7.111,12.833,11.37,288
+2026-12-01,temperature.windChill,celsius,5.278,13.111,11.22,288
+2026-12-01,wind.direction,degrees,91,341,163.38,288
+2026-12-01,wind.gust,m/s,0.894,8.941,4.14,288
+2026-12-01,wind.run,km,,129.77,,288
+2026-12-01,wind.speed,m/s,0.054,5.029,1.5,288
