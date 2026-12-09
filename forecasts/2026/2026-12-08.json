@@ -80,5 +80,13 @@
   }
  },
  "brief": "Issued 2026-12-08 18:00.\nNow: 10.4C, dew point 9.4C, humidity 94%, wind 0.2 m/s E, gusts to 4 m/s in the last 6h, pressure 1032.4 hPa (-0.4 in 3h), rain last 24h 0.0 mm.\nModel (corrected for here): overnight low 7.9C (likely range 6.7C to 9.0C); frost chance 0%; rain in next 6h 6%; rain by 18:00 tomorrow 15%; tomorrow's high 12.1C.\nWeather models, tonight's low: ECMWF 7.7C, ICON 5.6C, Harmonie 3.4C, Met Office 4.9C, Met Éireann 4.1C (they disagree by 4.3C).\nWeather models, tomorrow's high: ECMWF 9.4C, ICON 10.0C, Harmonie 9.8C, Met Office 9.9C, Met Éireann 11.4C (they disagree by 2.0C).\nWeather models, rain by 18:00 tomorrow: wet in 0 of 5.\nNormal for date: low 5.5C, high 10.0C.\nLast night's low: 8.4C.\nSimilar past evenings: 2023-12-16 (low 8.9C, next 24h rain 0.8 mm), 2023-12-15 (low 8.9C, next 24h rain 0.2 mm), 2026-12-03 (low 7.2C, next 24h rain 3.0 mm), 2026-12-04 (low 7.6C, next 24h rain 1.2 mm), 2023-12-17 (low 10.5C, next 24h rain 2.8 mm).",
- "issued_at": "2026-12-08T18:25:24Z"
+ "issued_at": "2026-12-08T18:25:24Z",
+ "verification": {
+  "night_min": 4.8,
+  "day_max": 13.5,
+  "rain_24h_mm": 0.2,
+  "frost": false,
+  "wet": true,
+  "verified_at": "2026-12-09T18:29:18Z"
+ }
 }
