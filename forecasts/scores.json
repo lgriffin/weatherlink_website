@@ -1,37 +1,37 @@
 {
- "evenings": 53,
+ "evenings": 54,
  "from": "2026-10-12",
- "to": "2026-12-08",
+ "to": "2026-12-09",
  "night_min_mae": 0.65,
- "day_max_mae": 0.87,
- "frost_brier": 0.01,
- "rain_24h_brier": 0.073,
+ "day_max_mae": 0.86,
+ "frost_brier": 0.009,
+ "rain_24h_brier": 0.071,
  "frost_nights": 1,
  "weather_models": {
   "ecmwf_ifs025": {
-   "night_min_mae": 2.3,
+   "night_min_mae": 2.31,
    "day_max_mae": 2.85,
-   "evenings": 51
+   "evenings": 52
   },
   "icon_seamless": {
-   "night_min_mae": 1.86,
+   "night_min_mae": 1.87,
    "day_max_mae": 2.6,
-   "evenings": 51
+   "evenings": 52
   },
   "knmi_harmonie_arome_europe": {
-   "night_min_mae": 2.89,
+   "night_min_mae": 2.88,
    "day_max_mae": 2.65,
-   "evenings": 51
+   "evenings": 52
   },
   "met_eireann": {
-   "night_min_mae": 0.93,
-   "day_max_mae": 1.08,
-   "evenings": 25
+   "night_min_mae": 0.91,
+   "day_max_mae": 1.06,
+   "evenings": 26
   },
   "ukmo_seamless": {
    "night_min_mae": 1.88,
-   "day_max_mae": 2.64,
-   "evenings": 51
+   "day_max_mae": 2.63,
+   "evenings": 52
   }
  }
 }
