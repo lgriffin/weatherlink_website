@@ -1,0 +1,84 @@
+{
+ "station": "Graigue",
+ "timezone": "Europe/Dublin",
+ "evening": {
+  "date": "2026-12-16",
+  "night_min": 4.2,
+  "night_min_range": [
+   3.1,
+   5.3
+  ],
+  "frost_chance": 0.0,
+  "day_max": 10.3,
+  "rain_next_24h_chance": 0.99,
+  "normal_low": 5.6,
+  "normal_high": 9.7,
+  "analogs": [
+   {
+    "date": "2025-12-19",
+    "night_min": 5.3,
+    "rain_24h_next": 6.8
+   },
+   {
+    "date": "2025-12-16",
+    "night_min": 3.7,
+    "rain_24h_next": 16.2
+   },
+   {
+    "date": "2025-12-21",
+    "night_min": 6.1,
+    "rain_24h_next": 2.4
+   },
+   {
+    "date": "2023-12-02",
+    "night_min": 0.9,
+    "rain_24h_next": 1.4
+   },
+   {
+    "date": "2023-11-28",
+    "night_min": 3.1,
+    "rain_24h_next": 0.0
+   }
+  ]
+ },
+ "latest_hour": {
+  "time": "2026-12-16T18:00:00+00:00",
+  "rain_next_6h_chance": 0.543,
+  "temp_in_24h": 8.7
+ },
+ "models": {
+  "night_min": "night_min+guidance",
+  "day_max": "day_max+guidance",
+  "rain_next_24h": "rain_next_24h+guidance",
+  "rain_next_6h": "rain_next_6h+guidance"
+ },
+ "guidance": {
+  "ecmwf_ifs025": {
+   "night_min": 2.0,
+   "day_max": 7.3,
+   "rain_24h": 15.2
+  },
+  "icon_seamless": {
+   "night_min": 3.2,
+   "day_max": 7.7,
+   "rain_24h": 14.1
+  },
+  "knmi_harmonie_arome_europe": {
+   "night_min": -0.9,
+   "day_max": 8.2,
+   "rain_24h": 23.0
+  },
+  "ukmo_seamless": {
+   "night_min": 1.7,
+   "day_max": 8.4,
+   "rain_24h": 11.0
+  },
+  "met_eireann": {
+   "night_min": 1.6,
+   "day_max": 10.0,
+   "rain_24h": 11.6
+  }
+ },
+ "brief": "Issued 2026-12-16 18:00.\nNow: 4.9C, dew point 3.6C, humidity 92%, wind 0.2 m/s SE, gusts to 3 m/s in the last 6h, pressure 1009.9 hPa (-0.3 in 3h), rain last 24h 3.8 mm.\nModel (corrected for here): overnight low 4.2C (likely range 3.1C to 5.3C); frost chance 0%; rain in next 6h 51%; rain by 18:00 tomorrow 99%; tomorrow's high 10.3C.\nWeather models, tonight's low: ECMWF 2.0C, ICON 3.2C, Harmonie -0.9C, Met Office 1.7C, Met Éireann 1.6C (they disagree by 4.1C).\nWeather models, tomorrow's high: ECMWF 7.3C, ICON 7.7C, Harmonie 8.2C, Met Office 8.4C, Met Éireann 10.0C (they disagree by 2.7C).\nWeather models, rain by 18:00 tomorrow: wet in 5 of 5 (up to 23.0 mm).\nNormal for date: low 5.6C, high 9.7C.\nLast night's low: 5.6C.\nSimilar past evenings: 2025-12-19 (low 5.3C, next 24h rain 6.8 mm), 2025-12-16 (low 3.7C, next 24h rain 16.2 mm), 2025-12-21 (low 6.1C, next 24h rain 2.4 mm), 2023-12-02 (low 0.9C, next 24h rain 1.4 mm), 2023-11-28 (low 3.1C, next 24h rain 0.0 mm).",
+ "issued_at": "2026-12-16T18:26:56Z"
+}
