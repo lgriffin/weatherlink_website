@@ -19086,5 +19086,205 @@
   "endTimestamp": "2026-12-26T23:11:29.000Z",
   "syncedAt": "2026-12-26T23:11:30.000Z",
   "observationCount": 136
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T00:33:53.000Z",
+  "syncedAt": "2026-12-27T00:33:54.000Z",
+  "observationCount": 168
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T01:14:04.000Z",
+  "syncedAt": "2026-12-27T01:14:05.000Z",
+  "observationCount": 184
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T02:18:11.000Z",
+  "syncedAt": "2026-12-27T02:18:12.000Z",
+  "observationCount": 210
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T03:16:21.000Z",
+  "syncedAt": "2026-12-27T03:16:22.000Z",
+  "observationCount": 234
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T04:15:35.000Z",
+  "syncedAt": "2026-12-27T04:15:36.000Z",
+  "observationCount": 256
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T05:13:26.000Z",
+  "syncedAt": "2026-12-27T05:13:27.000Z",
+  "observationCount": 280
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T06:20:17.000Z",
+  "syncedAt": "2026-12-27T06:20:18.000Z",
+  "observationCount": 306
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T07:13:16.000Z",
+  "syncedAt": "2026-12-27T07:13:17.000Z",
+  "observationCount": 328
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T08:16:09.000Z",
+  "syncedAt": "2026-12-27T08:16:10.000Z",
+  "observationCount": 354
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T09:13:14.000Z",
+  "syncedAt": "2026-12-27T09:13:15.000Z",
+  "observationCount": 376
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T10:11:55.000Z",
+  "syncedAt": "2026-12-27T10:11:56.000Z",
+  "observationCount": 400
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T11:13:55.000Z",
+  "syncedAt": "2026-12-27T11:13:56.000Z",
+  "observationCount": 424
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T12:17:40.000Z",
+  "syncedAt": "2026-12-27T12:17:42.000Z",
+  "observationCount": 450
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T13:11:33.000Z",
+  "syncedAt": "2026-12-27T13:11:33.000Z",
+  "observationCount": 472
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T14:11:55.000Z",
+  "syncedAt": "2026-12-27T14:11:56.000Z",
+  "observationCount": 496
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T15:11:28.000Z",
+  "syncedAt": "2026-12-27T15:11:29.000Z",
+  "observationCount": 520
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T16:13:22.000Z",
+  "syncedAt": "2026-12-27T16:13:23.000Z",
+  "observationCount": 544
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T17:11:48.000Z",
+  "syncedAt": "2026-12-27T17:11:49.000Z",
+  "observationCount": 568
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-26T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T17:34:00.000Z",
+  "syncedAt": "2026-12-27T18:14:34.000Z",
+  "observationCount": 576
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-27T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T18:14:33.000Z",
+  "syncedAt": "2026-12-27T18:14:36.000Z",
+  "observationCount": 16
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-27T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T19:10:41.000Z",
+  "syncedAt": "2026-12-27T19:10:42.000Z",
+  "observationCount": 40
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-27T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T20:13:06.000Z",
+  "syncedAt": "2026-12-27T20:13:07.000Z",
+  "observationCount": 64
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-27T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T21:11:29.000Z",
+  "syncedAt": "2026-12-27T21:11:30.000Z",
+  "observationCount": 88
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-27T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T22:12:02.000Z",
+  "syncedAt": "2026-12-27T22:12:03.000Z",
+  "observationCount": 112
+ },
+ {
+  "stationId": "151987",
+  "sensorId": "803862",
+  "startTimestamp": "2026-12-27T17:34:00.000Z",
+  "endTimestamp": "2026-12-27T23:11:44.000Z",
+  "syncedAt": "2026-12-27T23:11:45.000Z",
+  "observationCount": 136
  }
 ]
