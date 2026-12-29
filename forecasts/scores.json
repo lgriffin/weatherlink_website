@@ -1,11 +1,11 @@
 {
- "evenings": 72,
+ "evenings": 73,
  "from": "2026-10-12",
- "to": "2026-12-27",
+ "to": "2026-12-28",
  "night_min_mae": 0.68,
  "day_max_mae": 0.8,
  "frost_brier": 0.007,
- "rain_24h_brier": 0.068,
+ "rain_24h_brier": 0.075,
  "frost_nights": 1,
  "weather_models": {
   "ecmwf_ifs025": {
@@ -24,9 +24,9 @@
    "evenings": 70
   },
   "met_eireann": {
-   "night_min_mae": 1.0,
-   "day_max_mae": 0.95,
-   "evenings": 44
+   "night_min_mae": 1.06,
+   "day_max_mae": 0.96,
+   "evenings": 45
   },
   "ukmo_seamless": {
    "night_min_mae": 1.88,
