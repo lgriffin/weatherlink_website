@@ -10,5 +10,11 @@
    "met_eireann"
   ],
   "complete": false
+ },
+ "2027-01": {
+  "models": [
+   "met_eireann"
+  ],
+  "complete": false
  }
 }
