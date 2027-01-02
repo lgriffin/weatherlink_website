@@ -1,0 +1,16 @@
+date,measurement,unit,min,max,avg,count
+2027-01-01,humidity.outdoor,percent,82,94.8,90.38,288
+2027-01-01,pressure.absolute,hPa,967.83,983.238,976.83,288
+2027-01-01,pressure.seaLevel,hPa,981.782,997.36,990.88,288
+2027-01-01,rain.daily,mm,,13.2,,288
+2027-01-01,rain.rate,mm/h,0,9.4,0.57,288
+2027-01-01,temperature.dewPoint,celsius,-0.833,2.833,0.83,288
+2027-01-01,temperature.heatIndex,celsius,0.056,4.889,2.26,288
+2027-01-01,temperature.outdoor,celsius,0.056,4.889,2.23,288
+2027-01-01,temperature.thwIndex,celsius,-4.333,4.889,0.7,288
+2027-01-01,temperature.wetBulb,celsius,-0.333,3.556,1.59,288
+2027-01-01,temperature.windChill,celsius,-4.333,4.889,0.7,288
+2027-01-01,wind.direction,degrees,0,355,219.53,288
+2027-01-01,wind.gust,m/s,0,11.176,4,288
+2027-01-01,wind.run,km,,160.02,,288
+2027-01-01,wind.speed,m/s,0,6.898,1.85,288
